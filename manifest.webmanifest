@@ -1,0 +1,24 @@
+{
+  "name": "100 Push-Ups",
+  "short_name": "100 Push-Ups",
+  "description": "100 consecutive push-ups in 100 days — with camera rep counter, cloud sync & friends leaderboard.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050A16",
+  "theme_color": "#050A16",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
